@@ -1,0 +1,139 @@
+{
+  "cohort": {
+    "name": "Sample cohort: 2nd-year CS batch",
+    "students": 184,
+    "submissions": 9312,
+    "sample": true
+  },
+  "heatmap": [
+    {
+      "skill_id": "sk_dp_state_prev",
+      "parent": "dp",
+      "failure_rate": 0.62,
+      "attempts": 1180
+    },
+    {
+      "skill_id": "sk_dp_knapsack",
+      "parent": "dp",
+      "failure_rate": 0.41,
+      "attempts": 620
+    },
+    {
+      "skill_id": "sk_greedy_exchange",
+      "parent": "greedy",
+      "failure_rate": 0.55,
+      "attempts": 940
+    },
+    {
+      "skill_id": "sk_greedy_sort_key",
+      "parent": "greedy",
+      "failure_rate": 0.33,
+      "attempts": 870
+    },
+    {
+      "skill_id": "sk_two_pointers_monotonic",
+      "parent": "two pointers",
+      "failure_rate": 0.29,
+      "attempts": 700
+    },
+    {
+      "skill_id": "sk_bs_on_answer",
+      "parent": "binary search",
+      "failure_rate": 0.47,
+      "attempts": 810
+    },
+    {
+      "skill_id": "sk_math_overflow",
+      "parent": "math",
+      "failure_rate": 0.58,
+      "attempts": 1320
+    },
+    {
+      "skill_id": "sk_math_modular",
+      "parent": "math",
+      "failure_rate": 0.36,
+      "attempts": 560
+    },
+    {
+      "skill_id": "sk_impl_edge_cases",
+      "parent": "implementation",
+      "failure_rate": 0.51,
+      "attempts": 1510
+    },
+    {
+      "skill_id": "sk_impl_multitest_reset",
+      "parent": "implementation",
+      "failure_rate": 0.44,
+      "attempts": 1210
+    },
+    {
+      "skill_id": "sk_graph_bfs_grid",
+      "parent": "graphs",
+      "failure_rate": 0.24,
+      "attempts": 480
+    },
+    {
+      "skill_id": "sk_graph_dsu",
+      "parent": "graphs",
+      "failure_rate": 0.31,
+      "attempts": 390
+    },
+    {
+      "skill_id": "sk_prefix_sums",
+      "parent": "prefix sums",
+      "failure_rate": 0.27,
+      "attempts": 900
+    },
+    {
+      "skill_id": "sk_constructive_pattern",
+      "parent": "constructive",
+      "failure_rate": 0.39,
+      "attempts": 640
+    }
+  ],
+  "top_failures": [
+    {
+      "pattern": "Answer initialised to 0 when every value can be negative",
+      "share": 0.21,
+      "example": "max subarray, best gain"
+    },
+    {
+      "pattern": "32-bit overflow in running sums and products",
+      "share": 0.18,
+      "example": "sum of n values up to 1e9"
+    },
+    {
+      "pattern": "Greedy choice taken without an exchange argument",
+      "share": 0.15,
+      "example": "coin change with arbitrary coins"
+    },
+    {
+      "pattern": "Global arrays not reset between testcases",
+      "share": 0.12,
+      "example": "visited[], counters"
+    },
+    {
+      "pattern": "Off-by-one on inclusive window bounds",
+      "share": 0.09,
+      "example": "two pointers, prefix sums"
+    }
+  ],
+  "question_twists": [
+    {
+      "skill_id": "sk_dp_state_prev",
+      "twist": "Allow skipping exactly one element, so the state must remember whether the skip was used."
+    },
+    {
+      "skill_id": "sk_greedy_exchange",
+      "twist": "Use non-canonical coin sets so 'largest first' fails on small amounts."
+    },
+    {
+      "skill_id": "sk_math_overflow",
+      "twist": "Raise value bounds to 10^9 with n up to 2·10^5 so int sums overflow."
+    },
+    {
+      "skill_id": "sk_impl_multitest_reset",
+      "twist": "Add many tiny testcases after one large one, so stale state shows up."
+    }
+  ]
+}

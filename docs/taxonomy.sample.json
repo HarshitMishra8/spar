@@ -1,0 +1,122 @@
+{
+  "skills": [
+    {
+      "id": "sk_dp_state_prev",
+      "name": "DP: choosing state when the transition depends on the previous element",
+      "parent": "dp",
+      "cf_tags": [
+        "dp"
+      ]
+    },
+    {
+      "id": "sk_dp_knapsack",
+      "name": "DP: knapsack-style capacity states",
+      "parent": "dp",
+      "cf_tags": [
+        "dp"
+      ]
+    },
+    {
+      "id": "sk_greedy_exchange",
+      "name": "Greedy: justifying a choice with an exchange argument",
+      "parent": "greedy",
+      "cf_tags": [
+        "greedy"
+      ]
+    },
+    {
+      "id": "sk_greedy_sort_key",
+      "name": "Greedy: picking the right sort key",
+      "parent": "greedy",
+      "cf_tags": [
+        "sortings"
+      ]
+    },
+    {
+      "id": "sk_two_pointers_monotonic",
+      "name": "Two pointers: monotonic window",
+      "parent": "two pointers",
+      "cf_tags": [
+        "two pointers"
+      ]
+    },
+    {
+      "id": "sk_bs_on_answer",
+      "name": "Binary search on the answer",
+      "parent": "binary search",
+      "cf_tags": [
+        "binary search",
+        "ternary search"
+      ]
+    },
+    {
+      "id": "sk_math_overflow",
+      "name": "Math: overflow-safe arithmetic (64-bit)",
+      "parent": "math",
+      "cf_tags": [
+        "math"
+      ]
+    },
+    {
+      "id": "sk_math_modular",
+      "name": "Math: modular arithmetic",
+      "parent": "math",
+      "cf_tags": [
+        "number theory",
+        "combinatorics"
+      ]
+    },
+    {
+      "id": "sk_impl_edge_cases",
+      "name": "Implementation: edge cases (n = 1, empty, equal values)",
+      "parent": "implementation",
+      "cf_tags": [
+        "implementation",
+        "brute force"
+      ]
+    },
+    {
+      "id": "sk_impl_multitest_reset",
+      "name": "Implementation: resetting state between testcases",
+      "parent": "implementation",
+      "cf_tags": [
+        "implementation"
+      ]
+    },
+    {
+      "id": "sk_graph_bfs_grid",
+      "name": "Graphs: BFS shortest path",
+      "parent": "graphs",
+      "cf_tags": [
+        "graphs",
+        "shortest paths",
+        "dfs and similar"
+      ]
+    },
+    {
+      "id": "sk_graph_dsu",
+      "name": "Graphs: DSU for connectivity",
+      "parent": "graphs",
+      "cf_tags": [
+        "dsu",
+        "trees"
+      ]
+    },
+    {
+      "id": "sk_prefix_sums",
+      "name": "Prefix sums and difference arrays",
+      "parent": "prefix sums",
+      "cf_tags": [
+        "data structures"
+      ]
+    },
+    {
+      "id": "sk_constructive_pattern",
+      "name": "Constructive: find the pattern from small cases",
+      "parent": "constructive",
+      "cf_tags": [
+        "constructive algorithms"
+      ]
+    }
+  ]
+}
