@@ -1,0 +1,130 @@
+{
+ "cohort": "Sample cohort (synthetic)",
+ "students": 120,
+ "skills": [
+  {
+   "skill_id": "sk_impl_multitest_reset",
+   "fail_rate": 0.62,
+   "top_mistake": "Clears only part of the array or forgets to reset between testcases"
+  },
+  {
+   "skill_id": "sk_math_overflow",
+   "fail_rate": 0.58,
+   "top_mistake": "Uses int for sums that exceed 2^31"
+  },
+  {
+   "skill_id": "sk_impl_indexing",
+   "fail_rate": 0.55,
+   "top_mistake": "Loops with i<=n on 0-indexed arrays"
+  },
+  {
+   "skill_id": "sk_greedy_vs_dp",
+   "fail_rate": 0.51,
+   "top_mistake": "Forces a greedy on a problem that needs DP"
+  },
+  {
+   "skill_id": "sk_bs_boundaries",
+   "fail_rate": 0.48,
+   "top_mistake": "Infinite loop from lo=mid with floor division"
+  },
+  {
+   "skill_id": "sk_dp_state_prev",
+   "fail_rate": 0.46,
+   "top_mistake": "DP state does not remember the previous choice"
+  },
+  {
+   "skill_id": "sk_greedy_sort_key",
+   "fail_rate": 0.44,
+   "top_mistake": "Sorts by value when ratio or deadline matters"
+  },
+  {
+   "skill_id": "sk_prefix_1d",
+   "fail_rate": 0.41,
+   "top_mistake": "Off-by-one between prefix[r] and prefix[l-1]"
+  },
+  {
+   "skill_id": "sk_graph_components",
+   "fail_rate": 0.38,
+   "top_mistake": "Forgets to reset visited per testcase"
+  },
+  {
+   "skill_id": "sk_nt_modular",
+   "fail_rate": 0.36,
+   "top_mistake": "Overflow in a*b before taking mod"
+  },
+  {
+   "skill_id": "sk_tp_window",
+   "fail_rate": 0.33,
+   "top_mistake": "Does not remove the left element's contribution"
+  },
+  {
+   "skill_id": "sk_graph_dijkstra",
+   "fail_rate": 0.31,
+   "top_mistake": "Uses int for distances"
+  },
+  {
+   "skill_id": "sk_cons_small_patterns",
+   "fail_rate": 0.29,
+   "top_mistake": "Pattern checked only on a few small cases"
+  },
+  {
+   "skill_id": "sk_ds_monotonic_stack",
+   "fail_rate": 0.27,
+   "top_mistake": "Wrong pop condition (< vs <=)"
+  },
+  {
+   "skill_id": "sk_str_counting",
+   "fail_rate": 0.22,
+   "top_mistake": "Wrong character offset or counters not reset"
+  }
+ ],
+ "patterns": [
+  {
+   "pattern": "Passes samples, fails on n=1",
+   "share": 0.34,
+   "example": "Code assumes at least two elements"
+  },
+  {
+   "pattern": "Integer overflow on large values",
+   "share": 0.29,
+   "example": "int sum of 2e5 values up to 1e9"
+  },
+  {
+   "pattern": "State leaks across testcases",
+   "share": 0.26,
+   "example": "Global vector not cleared between tests"
+  },
+  {
+   "pattern": "Greedy without a proof",
+   "share": 0.21,
+   "example": "Picks the largest element first, fails on a small counterexample"
+  },
+  {
+   "pattern": "Right idea, too slow on max input",
+   "share": 0.17,
+   "example": "O(n^2) loop where n = 2e5"
+  }
+ ],
+ "suggested_twists": [
+  {
+   "skill_id": "sk_impl_multitest_reset",
+   "twist": "Give many short testcases in one file so leftover state shows up."
+  },
+  {
+   "skill_id": "sk_math_overflow",
+   "twist": "Set every value to the maximum so a 32-bit sum silently wraps."
+  },
+  {
+   "skill_id": "sk_greedy_vs_dp",
+   "twist": "Ask for a 5-element input where the greedy answer is not optimal."
+  },
+  {
+   "skill_id": "sk_bs_boundaries",
+   "twist": "Ask for the first index satisfying a predicate in a range of size 1 or 2."
+  },
+  {
+   "skill_id": "sk_dp_state_prev",
+   "twist": "Add one rule about adjacent choices and see who updates the state."
+  }
+ ]
+}
