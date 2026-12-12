@@ -1,0 +1,74 @@
+// Mirrors the API contract in CLAUDE.md, plus the additive fields the backend README lists.
+
+export type ProblemSummary = { id: string; title: string; rating: number | null; micro_skills: string[] };
+export type Problem = ProblemSummary & { statement: string };
+export type Attempt = { name: string; code: string };
+
+export type RunResult = { stdout: string; time_ms: number; verdict: "OK" | "TLE" | "RE" | "CE"; error?: string };
+
+export type Assumption = {
+  id: string; description: string; line: number | null;
+  category: "boundary" | "overflow" | "ordering" | "reset" | "complexity" | "other";
+  confirmed?: boolean;
+};
+export type RedTeamTest = {
+  assumption_id: string; input: string; expected: string; got: string;
+  verdict: "OK" | "WA" | "TLE" | "RE"; broke: boolean; source?: "llm" | "edge" | "stress"; input_truncated?: boolean;
+};
+export type RedTeamResult = {
+  assumptions: Assumption[]; tests: RedTeamTest[];
+  summary?: { total: number; broken: number; invalid_dropped: number; stress_tests_run: number };
+  warnings?: string[];
+};
+
+export type MutateResult = {
+  variant_id: string; title: string; statement: string; skill_targeted: string;
+  verified: { tests_run: number; passed: number }; status: "verified" | "rejected"; reason?: string;
+};
+
+export type DivergenceResult = {
+  divergence_line: number | null; wrong_decision: string; question: string; failing_input?: string | null;
+  source?: "offline";
+};
+
+export type Recommendation = { problem_id: string; name: string; rating: number; p_solve: number; micro_skills?: string[] };
+export type Twin = {
+  handle: string; skills: Record<string, number>; weakest: string[]; recommended: Recommendation[];
+  skill_names?: Record<string, string>; evidence?: Record<string, number>;
+  attempted?: number; solved?: number; source?: "seeded" | "codeforces";
+};
+export type Skill = { id: string; name: string; description: string; group: string };
+
+export type Note = {
+  note_id: string; problem_id: string; problem_title?: string; title: string; key_observation: string;
+  mistake_fixed: string; complexity: string; skills: string[]; revise_question: string;
+  created_at?: number; draft?: boolean;
+};
+
+export type GenomeEntry = { category: string; description: string; line: number | null; problem_id?: string; created_at?: number };
+export type Genome = {
+  categories: Record<string, number>; labels?: Record<string, string>; recent: GenomeEntry[]; top_warning: string | null;
+};
+export type LintWarning = { category: string; message: string; line: number | null; history?: number };
+
+export type QuizQuestion = {
+  id: string; type: string; code?: string; question: string; options: string[]; answer_index: number;
+  explanation: string; category?: string;
+};
+
+export type ReviewItem = {
+  item_id: string; type: "quiz" | "note" | "resolve"; ref_id: string; title: string;
+  prompt?: string; answer?: string; question?: QuizQuestion;
+};
+export type Today = { items: ReviewItem[]; due_count?: number; next_due?: number | null };
+
+export type Weekly = {
+  summary: string; improved: string[]; still_weak: string[]; plan: string[];
+  stats?: { bugs_this_week: number; bugs_last_week: number; notes_this_week: number; quiz_accuracy: number | null };
+};
+
+export type CompanyInsights = {
+  org: string; cohort_size: number; period: string; note: string;
+  categories: string[]; skills: string[]; heatmap: Record<string, Record<string, number>>;
+  weekly: ({ week: string } & Record<string, number | string>)[]; top_insights: string[];
+};

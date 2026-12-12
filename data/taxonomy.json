@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "note": "Micro-skills SPAR tracks. cf_tags says which Codeforces tags hint at a skill (used when a problem has no hand tagging).",
+  "groups": [
+    {
+      "id": "basics",
+      "name": "Implementation basics",
+      "skills": [
+        {"id": "sk_overflow_int64", "name": "Overflow awareness", "description": "noticing when sums/products leave 32-bit range and using 64-bit", "cf_tags": ["math", "implementation"]},
+        {"id": "sk_edge_small_n", "name": "Tiny-n edge cases", "description": "handling n = 1, n = 2, empty ranges and other degenerate inputs", "cf_tags": ["implementation", "constructive algorithms"]},
+        {"id": "sk_multitest_reset", "name": "Multi-test hygiene", "description": "resetting global state between test cases without paying O(MAX) per test", "cf_tags": ["implementation"]},
+        {"id": "sk_simulation", "name": "Careful simulation", "description": "turning a long statement into exact step-by-step code", "cf_tags": ["implementation", "brute force"]}
+      ]
+    },
+    {
+      "id": "arrays",
+      "name": "Arrays & ranges",
+      "skills": [
+        {"id": "sk_prefix_sums", "name": "Prefix sums", "description": "answering range-sum style questions with prefix arrays", "cf_tags": ["data structures", "implementation"]},
+        {"id": "sk_prefix_hashmap", "name": "Prefix sum + counting", "description": "counting subarrays with a property by storing prefix values in a map", "cf_tags": ["data structures", "hashing"]},
+        {"id": "sk_two_pointers_monotonic", "name": "Two pointers", "description": "moving two indices when the condition is monotonic in window size", "cf_tags": ["two pointers"]},
+        {"id": "sk_sorting_adjacent", "name": "Sort, then look at neighbours", "description": "realising the optimum only involves adjacent elements after sorting", "cf_tags": ["sortings"]}
+      ]
+    },
+    {
+      "id": "greedy",
+      "name": "Greedy & proofs",
+      "skills": [
+        {"id": "sk_greedy_exchange", "name": "Exchange-argument greedy", "description": "proving (or disproving) a greedy choice by swapping two elements", "cf_tags": ["greedy"]},
+        {"id": "sk_greedy_counterexample", "name": "Breaking a greedy", "description": "finding a small input where the obvious greedy is wrong and switching to DP", "cf_tags": ["greedy", "dp"]}
+      ]
+    },
+    {
+      "id": "search",
+      "name": "Searching",
+      "skills": [
+        {"id": "sk_binary_search_answer", "name": "Binary search on the answer", "description": "binary searching over the answer with a monotone check function", "cf_tags": ["binary search"]},
+        {"id": "sk_bitmasks", "name": "Bit tricks", "description": "reasoning per bit, xor properties, subset masks", "cf_tags": ["bitmasks"]}
+      ]
+    },
+    {
+      "id": "dp",
+      "name": "Dynamic programming",
+      "skills": [
+        {"id": "sk_dp_1d", "name": "1D DP", "description": "linear DP over a prefix with a small state", "cf_tags": ["dp"]},
+        {"id": "sk_dp_knapsack", "name": "Knapsack-style DP", "description": "DP over (item, capacity) and its unbounded / coin-change variants", "cf_tags": ["dp"]}
+      ]
+    },
+    {
+      "id": "graphs",
+      "name": "Graphs & math",
+      "skills": [
+        {"id": "sk_graph_bfs", "name": "BFS / shortest steps", "description": "modelling states as a graph and running BFS", "cf_tags": ["graphs", "shortest paths", "dfs and similar"]},
+        {"id": "sk_dsu", "name": "Union-find", "description": "merging components and answering connectivity", "cf_tags": ["dsu", "graphs"]},
+        {"id": "sk_number_theory", "name": "Number theory", "description": "gcd, divisors, modular arithmetic", "cf_tags": ["number theory", "math"]},
+        {"id": "sk_combinatorics", "name": "Counting", "description": "counting pairs/arrangements without enumerating them", "cf_tags": ["combinatorics", "math"]}
+      ]
+    }
+  ]
+}
